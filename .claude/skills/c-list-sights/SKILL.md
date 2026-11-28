@@ -234,11 +234,12 @@ The pattern that worked for Noord, Oost and Nieuw-West (2026-11-23/24):
   the slice's notes file.
 - **Record** the new ranks from the import's `created` results, append the round to
   `COVERAGE.md` (places added, dropped and why, next step), update `research/FOLLOW-UPS.md`,
-  commit, push, report.
+  commit, push (this repo's `main`), report.
 
 ## 2. Research
 
-Work in `research/<area>/` (e.g. `research/west/`):
+Work in `research/<area>/` (e.g. `research/west/`), in this repo. To see what is already
+live across all maps, query the backup (`pnpm backup pull`, see manage-content):
 
 - `map.yaml`: a snapshot of the live map's categories and fields. Refresh it from `pnpm -s dc map sights`.
 - `scripts/`: copy `validate.py`, `assemble.py` and `areas.py` from `research/west/scripts/`. They resolve `map.yaml` and `places/` relative to themselves.
@@ -311,16 +312,17 @@ pnpm -s dc import sights import/amsterdam-<area>-<round>.json --upsert --note "S
 - Read `summary` and every `failed` result, fix, and re-run. `--upsert` is safe to repeat.
   A burst of `"Something went wrong"` failures is usually transient: run the same import
   again until it reports 0 failed and everything unchanged.
-- **Commit every round's drafts before or right after importing.** West's rounds 2 and 3
-  went live from uncommitted files and were lost; 84 live places had no draft until they
-  were saved back from the site (an import file since archived; the live copy is the backup, `pnpm backup pull`).
-  The live site must never be the only copy.
+- **Commit every round's YAML drafts before or right after importing.** They are what the
+  next `--upsert` or rewrite starts from: West's rounds 2 and 3 went live from uncommitted
+  files and were lost, so 84 live places had no draft until they were saved back from the
+  site. The assembled JSON in `import/` is build output and is not kept: for what is
+  live, the site and its nightly backup (`pnpm backup pull`) are the record.
 - **Upsert never removes photos** (and doesn't re-upload for places that have some). To drop
   an outdated photo, `dc update <id>` with the remaining `photoIds`.
 - **Link labels:** distinct, no dashes: `Wikipedia (nl) Geuzenveld`, not `Wikipedia (nl) –
   Geuzenveld`. Quote labels that contain a comma (the validator rejects split labels).
 - Verify a few places with `pnpm -s dc place <id>`, in English and in Dutch.
-- Commit the research folder. Import files in `import/` are build output and stay untracked. Run Python with `-B` so no `__pycache__` gets committed.
+- Commit the research folder. Run Python with `-B` so no `__pycache__` gets committed.
 
 ## Fixing an existing place
 

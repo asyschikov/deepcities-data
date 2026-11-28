@@ -5,8 +5,16 @@ description: Research, add, update, translate, review and archive places (POIs),
 
 # Managing Deep Cities content
 
-All content goes through `pnpm dc` (`scripts/dc.ts`), a JSON-in/JSON-out client of the
-public API. Never write to D1 directly for content: the CLI goes through proposals, so
+All content goes through `pnpm dc`, a JSON-in/JSON-out client of the public API.
+
+**Where things live.** This repo (`deepcities-data`) holds the research, these skills and
+nothing the site runs on. The app and the CLI are in the code repo, checked out next to
+this one at `../deepcities` (or `$DEEPCITIES_DIR`); `pnpm dc` and `pnpm backup` here run
+its `scripts/dc.ts` and `scripts/backup.ts`, with paths relative to this repo. If `pnpm dc`
+can't find a package, run `pnpm install` once in the code repo. The live site is the copy
+of record for what has been imported: read it with `pnpm dc` or, for everything at once,
+from the backup (see "Reading what is live").
+ Never write to D1 directly for content: the CLI goes through proposals, so
 every change is validated, recorded in the place's history, and attributed to the token
 owner.
 
@@ -15,7 +23,7 @@ owner.
 1. `pnpm dc whoami` shows which site you are on (`url`) and as whom.
    - The default site is **live** (https://deepcities.org).
    - With a moderator/admin token, writes **publish immediately**.
-   - To work locally: `pnpm dev`, then `DC_URL=http://localhost:5173 DC_TOKEN=$(pnpm -s mint-token superadmin@deepcities.local --name agent | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.parse(s).token))')`.
+   - To work locally: `pnpm dev` in the code repo, then (also there, since `mint-token` writes to its local database) `DC_URL=http://localhost:5173 DC_TOKEN=$(pnpm -s mint-token superadmin@deepcities.local --name agent | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.parse(s).token))')`.
    - Not logged in: ask the user for a token from `<site>/me` → API tokens (`pnpm dc login <token>`), or mint one with `pnpm mint-token <email> --remote` if they ask you to.
 2. `pnpm dc help` and `pnpm dc schema` are the reference. Read them rather than guessing field names.
 3. `pnpm dc map <slug>` gives the map's `categories` (valid `category` keys) and `fields` (custom fields for `attributes`, with types and options). `pnpm dc maps` lists slugs.
@@ -27,7 +35,9 @@ Tell the user which site you are about to write to before bulk changes on live.
 
 1. **Research** (see Sources below). Collect facts with their sources; don't write from memory.
 2. **Write a data file** in `import/<area>-<topic>.json`: a JSON array of drafts.
-   Commit-worthy: it is the reproducible record of what was imported and why.
+   `import/` is untracked scratch: once imported, the site (and its nightly backup) is
+   the record. What is worth keeping is the research behind it (sources, notes, YAML
+   drafts), which goes in `research/<area>/` and is committed.
 3. **Dry run**: `pnpm dc import <slug> import/<file>.json --dry-run`.
 4. **Import**: `pnpm dc import <slug> import/<file>.json --note "Source: …"`.
    - Existing titles (case-insensitive) are skipped.
@@ -43,6 +53,7 @@ Bulk and cross-map work:
 - `pnpm dc update-many edits.json --note "why"`: `[{"id", "patch"}]` (ranks, flags, recategorising). `pnpm dc archive-many ids.json --note "why"`.
 - `pnpm dc copy <slug> <placeId>...`: puts places on another map with their photos and translations; the history note records the original. A correction to one copy is **not** carried to the other: fix both.
 - `pnpm dc export <slug>`: every place in full, with all translations and attributes. Use it to read back ranks or Dutch texts, and as a diff base.
+- **Reading what is live, all of it:** `pnpm backup pull` downloads last night's database dump and loads it into `../deepcities/backups/deepcities.sqlite` (tables `place`, `route`, `document`, `collection`, `place_override`, `collection_place`, `proposal`…; JSON columns as text). Query it with `sqlite3` for research across maps: it is read-only reference, up to a day old (`pnpm backup run` first for a fresh one), and never a way to write. Photos are not downloaded: `pnpm backup photo <photoId>...` fetches the ones you need. Old import files from before 2026-11-28 are not in this repo; don't look for them, read the site.
 - Add `--dry-run` to `update`, `archive` and the bulk commands to see the diff before writing to live.
 - `import` marks new places that match one on the city's other maps (`alsoOn`: same title, monument number, or < 25 m). Resolve each before the real import.
 - Bulk commands retry transient errors themselves and exit 1 if anything failed: no wrapper scripts needed.
@@ -166,7 +177,7 @@ reading"). Opening one highlights its places on the map. Only moderators+ write 
 
 ## Custom fields (map schema)
 
-- `pnpm dc fields <slug> <defs.json>` replaces the map's field list. Admin only. Keep the definitions in the code repo, `../deepcities/import/<city>-fields.json`.
+- `pnpm dc fields <slug> <defs.json>` replaces the map's field list. Admin only. Keep the definitions in the code repo, `../deepcities/scripts/data/<city>-fields.json` (the local seed uses them), and commit them there.
 - Keys are permanent. Fields **cannot be deleted**: to retire one, set `"hidden": true` (its values are kept). The server rejects a list that drops an existing key.
 - Changing a field's type doesn't convert stored values; check existing values first.
 - Values are stored and displayed in the language of the map (English).
@@ -174,7 +185,7 @@ reading"). Opening one highlights its places on the map. Only moderators+ write 
 ## Areas (official city divisions)
 
 - `pnpm dc areas <city>` lists a city's area hierarchy (`municipality` → `borough` → `neighbourhood` → `subNeighbourhood`; in Amsterdam stadsdeel → gebied → wijk). Use it to pick consistent `borough`/`neighbourhood`/`subNeighbourhood` field values.
-- Areas are shared reference data, not map content: only super admins change them, with `pnpm dc areas-import <file.json>`. For Amsterdam, run `node scripts/fetch-amsterdam-areas.ts` first. Places are matched to areas by their coordinates, so nothing needs assigning.
+- Areas are shared reference data, not map content: only super admins change them, with `pnpm dc areas-import <file.json>`. For Amsterdam, run `node scripts/fetch-amsterdam-areas.ts` in the code repo first; it writes `scripts/data/amsterdam-areas.json` there (pass that file's full path to `areas-import`). Places are matched to areas by their coordinates, so nothing needs assigning.
 
 ## Moderation queue
 
