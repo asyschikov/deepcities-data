@@ -9,7 +9,7 @@ Registers and Wikipedia say what a building *is*. Local sources say what it *mea
 nickname, the fight to save it, the neighbour who cleans the statue every Monday, the café
 that closed last spring. Deep Cities maps need both. This skill is about the second kind.
 
-It complements [c-list-sights](../c-list-sights/SKILL.md) (what goes on the map) and
+It complements [deep-sights](../deep-sights/SKILL.md) (what goes on the map) and
 [manage-content](../manage-content/SKILL.md) (how it gets there). The examples are from
 Amsterdam; the method works for any city.
 

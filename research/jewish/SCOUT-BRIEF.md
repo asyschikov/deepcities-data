@@ -11,7 +11,7 @@ Read first: `research/jewish/INVENTORY.json` (322 places already in our pool tha
 Jewish history, with ids; `hits` = how strongly; read their texts with
 `cd /Users/andrey/projects/deepcities/.claude/worktrees/agent-a3f2f45d176b45242 && pnpm -s dc place <id>`, read only),
 `.claude/skills/local-sources/SKILL.md` (how to scout informal sources),
-`.claude/skills/c-list-sights/SKILL.md` (shortlist format, rules) and the manage-content
+`.claude/skills/deep-sights/SKILL.md` (shortlist format, rules) and the manage-content
 skill's sections on documents and routes (`.claude/skills/manage-content/SKILL.md`).
 
 ## Scope (all periods)

@@ -1,7 +1,7 @@
 # Research brief: Deep Amsterdam, Oost round 4 (one slice per agent)
 
 Same rules as `research/oost/BRIEF-3.md` (read it fully, and everything it points to), plus the
-current `.claude/skills/c-list-sights/SKILL.md` "Rules that matter most", "Needs checking" and
+current `.claude/skills/deep-sights/SKILL.md` "Rules that matter most", "Needs checking" and
 "Outlook". Only the differences are here.
 
 Repo root: `/Users/andrey/.paradev/worktrees/deepcities-5f7b6710/documents-b8db62f6`.

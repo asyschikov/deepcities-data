@@ -1,6 +1,6 @@
 # West coverage
 
-Which of the eight West-standard sweeps have been done for stadsdeel West, per gebied, written retrospectively on 2026-11-24 to calibrate the completeness tests. West was built on 2026-11-20 and 2026-11-21, before the sweeps were written down (2026-11-23, `.claude/skills/c-list-sights/SKILL.md`), so this file records what was actually gone through, not what the standard asks for.
+Which of the eight West-standard sweeps have been done for stadsdeel West, per gebied, written retrospectively on 2026-11-24 to calibrate the completeness tests. West was built on 2026-11-20 and 2026-11-21, before the sweeps were written down (2026-11-23, `.claude/skills/deep-sights/SKILL.md`), so this file records what was actually gone through, not what the standard asks for.
 
 Status: **done** (the sources listed were gone through for the whole gebied), **partial** (some sources missing, only some wijken, or only reached through search), **not done**.
 

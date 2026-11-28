@@ -17,7 +17,7 @@ files. Never an em dash, nor a spaced en dash as one. Never mention the research
   fact you write must come from the member drafts** (their body, nl body and sources). Add
   nothing new; if members disagree, follow the one with the better source or leave it out.
 - Style and format: `research/centrum/BRIEF.md` ("Writing") and the skill
-  `.claude/skills/c-list-sights/SKILL.md` ("Rules that matter most").
+  `.claude/skills/deep-sights/SKILL.md` ("Rules that matter most").
 
 ## Each cluster place
 

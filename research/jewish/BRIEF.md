@@ -8,7 +8,7 @@ Centrum too.
 Repo root: `/Users/andrey/.paradev/worktrees/deepcities-5f7b6710/everything-from-here-current-b8db62f6`.
 Read first: your items in `research/jewish/scouts/SCOUT-C.md` or `SCOUT-R.md` (hook, pin,
 lead sources, caveats), `research/west/BRIEF.md` (the draft format, bilingual rule, photo
-rules), `.claude/skills/c-list-sights/SKILL.md` ("Rules that matter most") and
+rules), `.claude/skills/deep-sights/SKILL.md` ("Rules that matter most") and
 `.claude/skills/local-sources/SKILL.md`. Check the pool before writing (read only):
 `cd /Users/andrey/projects/deepcities/.claude/worktrees/agent-a3f2f45d176b45242 && pnpm -s dc places sights --all --q <word>`.
 

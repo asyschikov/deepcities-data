@@ -7,7 +7,7 @@ own findings, then look online, **well beyond Wikipedia**, for more hofjes and m
 Repo root: `/Users/andrey/.paradev/worktrees/deepcities-5f7b6710/everything-from-here-current-b8db62f6`.
 Read first: `research/hofjes/INVENTORY.json` (38 places already on our maps, with ids; plus
 the hofjes on nl.wikipedia's list that we lack), `.claude/skills/local-sources/SKILL.md`
-(how to scout informal sources), `.claude/skills/c-list-sights/SKILL.md` ("Rules that matter
+(how to scout informal sources), `.claude/skills/deep-sights/SKILL.md` ("Rules that matter
 most") and `research/west/BRIEF.md` (draft format, bilingual rule, photos). Our existing
 texts: `research/centrum/places/*.yaml` (grep the title) or `pnpm -s dc place <id>` (read only).
 

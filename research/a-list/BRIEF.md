@@ -3,7 +3,7 @@
 Repo root: `/Users/andrey/.paradev/worktrees/deepcities-5f7b6710/documents-b8db62f6`.
 
 Read fully first: `research/west/BRIEF.md` (the draft format, the bilingual rule, photos, links,
-sources) and `.claude/skills/c-list-sights/SKILL.md` (start with "Never make anything up" and the
+sources) and `.claude/skills/deep-sights/SKILL.md` (start with "Never make anything up" and the
 A-list paragraph at the top). The user's first rule: **never make anything up.** Every claim needs a
 source in `sources:`; no superlatives, "first / only / oldest" or quoted phrases unless a source
 says so.

@@ -1,7 +1,7 @@
 # Research brief: Deep Amsterdam, Nieuw-West round A (one slice per agent)
 
 Same rules as `research/nieuw-west/BRIEF.md` (read it fully, and the briefs it points to), and
-the current `.claude/skills/c-list-sights/SKILL.md` "Rules that matter most", "Needs checking"
+the current `.claude/skills/deep-sights/SKILL.md` "Rules that matter most", "Needs checking"
 and "Outlook". Model round brief: `research/noord/BRIEF-2.md` (public art and memory, round A).
 
 Repo root: `/Users/andrey/.paradev/worktrees/deepcities-5f7b6710/documents-b8db62f6`.

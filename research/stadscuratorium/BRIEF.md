@@ -14,7 +14,7 @@ touch only `research/stadscuratorium/places/$SLICE.yaml` and
 
 ## Read first
 
-1. `.claude/skills/c-list-sights/SKILL.md`, "Rules that matter most". This is current and
+1. `.claude/skills/deep-sights/SKILL.md`, "Rules that matter most". This is current and
    overrides anything older.
 2. `research/west/BRIEF.md`, "Output 1": the YAML format and the bilingual rule. These works
    are not monuments, so leave out the heritage fields unless the thing itself is listed.

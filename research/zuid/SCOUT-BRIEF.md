@@ -8,7 +8,7 @@ Repo root: `/Users/andrey/.paradev/worktrees/deepcities-5f7b6710/everything-from
 
 ## Read first
 
-- `.claude/skills/c-list-sights/SKILL.md`: what the map is, "1. Scout", "The West standard"
+- `.claude/skills/deep-sights/SKILL.md`: what the map is, "1. Scout", "The West standard"
   (your sweeps are numbered there) and "Rules that matter most" (gone things, food and drink,
   bar for a place).
 - `research/zuid/A-LIST.md`: what stays off the map in Zuid.

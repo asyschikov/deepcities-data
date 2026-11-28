@@ -11,7 +11,7 @@ Other agents work in this checkout at the same time: create and edit **only your
 
 ## Read first
 
-1. `.claude/skills/c-list-sights/SKILL.md`, the section "Rules that matter most". Those rules
+1. `.claude/skills/deep-sights/SKILL.md`, the section "Rules that matter most". Those rules
    are current and win over anything older.
 2. `research/west/BRIEF.md`, only for the **draft format** (the YAML example under "Output 1")
    and the photo rules. Its Dutch rule ("take their sentences") is **withdrawn**: see below.

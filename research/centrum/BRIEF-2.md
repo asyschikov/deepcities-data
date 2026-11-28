@@ -14,7 +14,7 @@ each enrich item inside the existing `research/centrum/places/<file>.yaml` it na
 
 ## Read first
 
-1. `.claude/skills/c-list-sights/SKILL.md`, "Rules that matter most". Current, and wins.
+1. `.claude/skills/deep-sights/SKILL.md`, "Rules that matter most". Current, and wins.
 2. `.claude/skills/local-sources/SKILL.md`: how to use local papers, blogs and residents' sites.
 3. `research/centrum/BRIEF.md`: "Writing", the YAML format, validate and dash grep, photos.
    Same rules here, except these are not monuments (omit heritage fields unless the thing

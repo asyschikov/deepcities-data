@@ -1,7 +1,7 @@
 # Research brief: West round 4 (one slice per gebied)
 
 Same rules as `research/west/BRIEF.md` (draft format, bilingual rule, photos) and the current
-`.claude/skills/c-list-sights/SKILL.md` ("Rules that matter most", "Needs checking",
+`.claude/skills/deep-sights/SKILL.md` ("Rules that matter most", "Needs checking",
 "Outlook", "Running a round"). Model round briefs: `research/nieuw-west/BRIEF-3.md`,
 `research/oost/BRIEF-4.md`; model drafts: `research/nieuw-west/places/r5-aker.yaml`.
 

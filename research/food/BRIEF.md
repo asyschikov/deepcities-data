@@ -8,7 +8,7 @@ Deep Amsterdam).
 Repo root: `/Users/andrey/.paradev/worktrees/deepcities-5f7b6710/everything-from-here-current-b8db62f6`.
 Read first: your items in `research/food/scouts/SCOUT-*.md` (hooks, pins, sources, caveats),
 `research/west/BRIEF.md` (draft format, bilingual rule, photo rules),
-`.claude/skills/c-list-sights/SKILL.md` ("Rules that matter most"), `.claude/skills/local-sources/SKILL.md`.
+`.claude/skills/deep-sights/SKILL.md` ("Rules that matter most"), `.claude/skills/local-sources/SKILL.md`.
 Map categories and fields: `cd /Users/andrey/projects/deepcities/.claude/worktrees/agent-a3f2f45d176b45242 && pnpm -s dc map sights` (cafés, bars, tasting rooms, eateries: `food-drink`; shops and markets: the best-fitting key, ask in notes if none fits). Check the pool before writing (read only): `pnpm -s dc places sights --all --q <word>`.
 
 ## Rules

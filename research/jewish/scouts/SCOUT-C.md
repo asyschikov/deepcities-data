@@ -43,7 +43,7 @@ the canal belt and the old centre. Scouted 2026-11-24. Shortlist only: nothing d
   with OSM/Nominatim. Six decimals; where a pin is an address centroid rather than the object
   itself, the item says so.
 
-All facts below are leads for the drafting agents, who verify and correct (see c-list-sights:
+All facts below are leads for the drafting agents, who verify and correct (see deep-sights:
 "the scout list is a lead, not a source"). Where only one source was read, the item says
 "second source needed".
 

@@ -12,7 +12,7 @@ the single place entry named in your task inside an existing `research/zuid/plac
 
 ## Read first
 
-1. `.claude/skills/c-list-sights/SKILL.md`, "Rules that matter most". Current, and wins.
+1. `.claude/skills/deep-sights/SKILL.md`, "Rules that matter most". Current, and wins.
 2. `research/zuid/BRIEF.md`: sections "Writing", "Output" (validate, dash grep) and the YAML
    format it points to (`research/west/BRIEF.md`, "Output 1"). Same rules here, except: these
    are not monuments (omit heritage fields unless the thing is listed), and the browser rule

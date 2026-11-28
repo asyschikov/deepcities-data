@@ -6,7 +6,7 @@ code repo, expected next to this one at `../deepcities` (or `$DEEPCITIES_DIR`).
 
 - `research/<area or theme>/`: one folder per district or theme map. Start from
   `research/NEXT.md` and `research/FOLLOW-UPS.md`.
-- `.claude/skills/`: the playbooks (`c-list-sights`, `local-sources`, `manage-content`).
+- `.claude/skills/`: the playbooks (`deep-sights`, `local-sources`, `manage-content`).
 - `pnpm dc …` runs the code repo's content CLI from here, so paths in commands are
   relative to this repo. It needs `pnpm install` done once in the code repo.
 - `import/` (untracked): JSON files assembled for `pnpm dc import`. Build output:

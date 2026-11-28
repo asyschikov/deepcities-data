@@ -1,7 +1,7 @@
 # Research brief: Deep Amsterdam, Noord round A (one slice per agent)
 
 Same rules as `research/noord/BRIEF.md` (read it fully, and the briefs it points to), and the
-current `.claude/skills/c-list-sights/SKILL.md` "Rules that matter most" (read them: they were
+current `.claude/skills/deep-sights/SKILL.md` "Rules that matter most" (read them: they were
 tightened on 2026-11-23 after a blind review). Model round briefs: `research/oost/BRIEF-2.md`
 and `research/oost/BRIEF-3.md`. This file only lists what is different.
 

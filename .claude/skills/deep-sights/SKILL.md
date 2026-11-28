@@ -1,13 +1,14 @@
 ---
-name: c-list-sights
-description: Scout, research and add sights to the "Deep Amsterdam" map (slug sights; formerly "C-list sights of Amsterdam"): the unusual, debatable, standing-out places that don't make the guidebook. Use when asked to find, gather, scout or add C-list sights, curiosities, murals, hidden history, odd museums or green escapes for a neighbourhood or district, to do another research round for an area, or to fix or refresh an existing C-list or Deep Amsterdam place.
+name: deep-sights
+description: The methodology for every place on the "Deep Amsterdam" map (slug sights) that is not A-list: scouting, researching, ranking, writing and importing the unusual, debatable, standing-out places that don't make the guidebook. Use when asked to find, gather, scout or add sights, curiosities, murals, hidden history, odd museums or green escapes for a neighbourhood or district, to do another research round for an area, or to fix or refresh an existing Deep Amsterdam place. (Formerly the deep-sights skill; "C-list" in older notes means these places.)
 ---
 
-# Gathering C-list sights for Deep Amsterdam
+# Gathering deep sights for Deep Amsterdam
 
 The **Deep Amsterdam** map (`sights`, at deepcities.org/amsterdam/sights) is Amsterdam off the
-A-list. It began as "C-list sights of Amsterdam", and "C-list" lives on as the in-joke for
-what goes on it. It is for **a curious resident or
+A-list. The map now holds everything, A-list included, but everything except the A-list
+needs the methodology in this skill (older notes and briefs call these places "C-list").
+It is for **a curious resident or
 an adventurous visitor**: the places that don't make it into the guidebook. Unusual,
 debatable, standing out, old or new. Listed monuments are the backbone. Beyond them:
 murals and public art, hidden history, curiosities, odd museums and green escapes.
@@ -32,7 +33,7 @@ Fleschjes, was first missed in Centrum).
 place that is part of the neighbourhood's fabric, almost a cultural establishment" (e.g. De Ceuvel).
 Ordinary good restaurants still don't qualify.
 
-This skill covers the C-list workflow. The general rules for `pnpm dc`, draft conventions,
+This skill covers the workflow for everything off the A-list. The general rules for `pnpm dc`, draft conventions,
 photos and areas are in [manage-content](../manage-content/SKILL.md). Read that first.
 
 ## The workflow
@@ -62,7 +63,7 @@ Don't skip step 1. The user wants to choose before anything is written or import
   - Odd stories: bunkers and shelters, vanished things, disputes, renamings, things that sank, burned or were stolen.
 - **Present a numbered shortlist.** For each item give:
   - a one-line hook;
-  - why it fits the C-list;
+  - why it belongs on the map;
   - a lead source link;
   - caveats (gone? not locatable? private? disputed?).
 

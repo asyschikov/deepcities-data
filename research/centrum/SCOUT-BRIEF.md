@@ -9,7 +9,7 @@ Scratch root (`$S`): `/private/tmp/claude-501/-Users-andrey--paradev-worktrees-d
 
 ## Read first
 
-- `.claude/skills/c-list-sights/SKILL.md`: what the map is, "The West standard" (the sweeps
+- `.claude/skills/deep-sights/SKILL.md`: what the map is, "The West standard" (the sweeps
   are numbered there) and "Rules that matter most".
 - `research/centrum/A-LIST.md`: what stays off the map in Centrum. Read it twice.
 - `research/zuid/SCOUT-C.md`: the format and level of a good scout file.
