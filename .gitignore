@@ -1,0 +1,6 @@
+# Import files assembled from research/ (build output; the site holds the result).
+import/
+__pycache__/
+.DS_Store
+.claude/*
+!.claude/skills/

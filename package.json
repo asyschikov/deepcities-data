@@ -1,0 +1,9 @@
+{
+  "name": "deepcities-research",
+  "private": true,
+  "license": "CC-BY-SA-4.0",
+  "scripts": {
+    "dc": "node --no-warnings \"${DEEPCITIES_DIR:-../deepcities}/scripts/dc.ts\"",
+    "backup": "node --no-warnings \"${DEEPCITIES_DIR:-../deepcities}/scripts/backup.ts\""
+  }
+}
