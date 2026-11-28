@@ -1,6 +1,6 @@
-# Deep Cities research: Claude Code instructions
+# Deep Cities data: Claude Code instructions
 
-The research behind the Deep Cities maps (deepcities.org): scouting notes, sources,
+This repo (`deepcities-data`, public, CC BY-SA 4.0) holds the research behind the Deep Cities maps (deepcities.org): scouting notes, sources,
 place drafts, route briefs, quality reviews. The app and the `dc` CLI live in the
 code repo, expected next to this one at `../deepcities` (or `$DEEPCITIES_DIR`).
 
