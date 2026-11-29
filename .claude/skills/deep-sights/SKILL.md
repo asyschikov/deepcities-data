@@ -240,7 +240,7 @@ The pattern that worked for Noord, Oost and Nieuw-West (2026-11-23/24):
 ## 2. Research
 
 Work in `research/<area>/` (e.g. `research/west/`), in this repo. To see what is already
-live across all maps, query the backup (`pnpm backup pull`, see manage-content):
+live across all maps, use the local copy of the backup (`pnpm backup sync`, see the sync-backup skill: SQLite plus one YAML file per live place). The area's folder holds:
 
 - `map.yaml`: a snapshot of the live map's categories and fields. Refresh it from `pnpm -s dc map sights`.
 - `scripts/`: copy `validate.py`, `assemble.py` and `areas.py` from `research/west/scripts/`. They resolve `map.yaml` and `places/` relative to themselves.
@@ -317,7 +317,7 @@ pnpm -s dc import sights import/amsterdam-<area>-<round>.json --upsert --note "S
   next `--upsert` or rewrite starts from: West's rounds 2 and 3 went live from uncommitted
   files and were lost, so 84 live places had no draft until they were saved back from the
   site. The assembled JSON in `import/` is build output and is not kept: for what is
-  live, the site and its nightly backup (`pnpm backup pull`) are the record.
+  live, the site and its nightly backup (`pnpm backup sync`, the sync-backup skill) are the record.
 - **Upsert never removes photos** (and doesn't re-upload for places that have some). To drop
   an outdated photo, `dc update <id>` with the remaining `photoIds`.
 - **Link labels:** distinct, no dashes: `Wikipedia (nl) Geuzenveld`, not `Wikipedia (nl) –

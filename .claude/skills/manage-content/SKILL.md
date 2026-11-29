@@ -13,7 +13,7 @@ this one at `../deepcities` (or `$DEEPCITIES_DIR`); `pnpm dc` and `pnpm backup` 
 its `scripts/dc.ts` and `scripts/backup.ts`, with paths relative to this repo. If `pnpm dc`
 can't find a package, run `pnpm install` once in the code repo. The live site is the copy
 of record for what has been imported: read it with `pnpm dc` or, for everything at once,
-from the backup (see "Reading what is live").
+from the local copy of the backup (the sync-backup skill).
  Never write to D1 directly for content: the CLI goes through proposals, so
 every change is validated, recorded in the place's history, and attributed to the token
 owner.
@@ -53,7 +53,7 @@ Bulk and cross-map work:
 - `pnpm dc update-many edits.json --note "why"`: `[{"id", "patch"}]` (ranks, flags, recategorising). `pnpm dc archive-many ids.json --note "why"`.
 - `pnpm dc copy <slug> <placeId>...`: puts places on another map with their photos and translations; the history note records the original. A correction to one copy is **not** carried to the other: fix both.
 - `pnpm dc export <slug>`: every place in full, with all translations and attributes. Use it to read back ranks or Dutch texts, and as a diff base.
-- **Reading what is live, all of it:** `pnpm backup pull` downloads last night's database dump and loads it into `../deepcities/backups/deepcities.sqlite` (tables `place`, `route`, `document`, `collection`, `place_override`, `collection_place`, `proposal`…; JSON columns as text). Query it with `sqlite3` for research across maps: it is read-only reference, up to a day old (`pnpm backup run` first for a fresh one), and never a way to write. To read or grep it as files, `pnpm backup export` unpacks that database into YAML under `../deepcities/backups/content/` (`maps/<slug>/map.yaml`, one file per place in `maps/<slug>/places/<borough>/`, plus `routes/` and `documents/`; shaped like the import drafts, with `nl:` beside the English fields and other maps' extra fields under `on_maps:`); it is rewritten on every run, so never edit it. Photos are not downloaded: `pnpm backup photo <photoId>...` fetches the ones you need. Old import files from before 2026-11-28 are not in this repo; don't look for them, read the site.
+- **Reading what is live, all of it:** use the sync-backup skill. `pnpm backup sync` brings last night's database dump down to `../deepcities/backups/`: `deepcities.sqlite` to query, and `content/maps/<slug>/…` as YAML (one file per place in `places/<borough>/`, plus `routes/`, `documents/` and `map.yaml`; shaped like the import drafts, with `nl:` beside the English and theme maps' extra fields under `on_maps:`). It is read-only reference, up to a day old (`pnpm backup run` first for a fresh one), and never a way to write. Photos are fetched on demand: `pnpm backup photo <photoId>...`. Old import files from before 2026-11-28 are not in this repo; don't look for them, read the site.
 - Add `--dry-run` to `update`, `archive` and the bulk commands to see the diff before writing to live.
 - `import` marks new places that match one on the city's other maps (`alsoOn`: same title, monument number, or < 25 m). Resolve each before the real import.
 - Bulk commands retry transient errors themselves and exit 1 if anything failed: no wrapper scripts needed.
