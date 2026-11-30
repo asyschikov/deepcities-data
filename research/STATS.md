@@ -1,4 +1,5 @@
-Deep Cities: stats for promo (30 Nov 2026, live data)
+Deep Cities: stats for promo (30 Nov 2026)
+(Source: the nightly backup. In the code repo run `pnpm backup sync`, then here `python3 research/stats/stats.py`.)
 
 BIG NUMBERS
 - 10 maps of Amsterdam, around 3,000 places, 133 routes, 35 long reads
